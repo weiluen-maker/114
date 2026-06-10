@@ -1,0 +1,6 @@
+{
+  "name": "AI 課堂筆記整理器",
+  "description": "一鍵將課程逐字稿或筆記整理成重點精華摘要與隨堂單選測驗的智慧學習工具",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
